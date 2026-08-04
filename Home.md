@@ -20,4 +20,4 @@ This wiki is a published reading view of the local *Loner: Spacer* campaign star
 
 ## Source
 
-The [main repository](https://github.com/skeolan/Loner-Spacer) remains authoritative. This wiki is generated from [source revision `4ffce2c`](https://github.com/skeolan/Loner-Spacer/commit/4ffce2cfd675f251a3d4a6a7e767b43d84451746).
+The [main repository](https://github.com/skeolan/Loner-Spacer) remains authoritative. This wiki is generated from [source revision `3d87297`](https://github.com/skeolan/Loner-Spacer/commit/3d87297925f84aadf9cb0f5b29921f4d5f2ae4f9).

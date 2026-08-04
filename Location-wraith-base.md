@@ -17,11 +17,11 @@
 
 ## Sources
 
-- [Opening Rolls](https://github.com/skeolan/Loner-Spacer/blob/4ffce2cfd675f251a3d4a6a7e767b43d84451746/campaign/_player/init/opening-rolls.md)
-- [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/4ffce2cfd675f251a3d4a6a7e767b43d84451746/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb)
+- [Opening Rolls](https://github.com/skeolan/Loner-Spacer/blob/3d87297925f84aadf9cb0f5b29921f4d5f2ae4f9/campaign/_player/init/opening-rolls.md)
+- [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/3d87297925f84aadf9cb0f5b29921f4d5f2ae4f9/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb)
 
 
 ---
 
-<sub>Published from [campaign/lorebook/locations/wraith-base.md](https://github.com/skeolan/Loner-Spacer/blob/4ffce2cfd675f251a3d4a6a7e767b43d84451746/campaign/lorebook/locations/wraith-base.md).</sub>
+<sub>Published from [campaign/lorebook/locations/wraith-base.md](https://github.com/skeolan/Loner-Spacer/blob/3d87297925f84aadf9cb0f5b29921f4d5f2ae4f9/campaign/lorebook/locations/wraith-base.md).</sub>
 

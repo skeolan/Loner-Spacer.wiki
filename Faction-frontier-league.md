@@ -15,5 +15,5 @@
 
 ---
 
-<sub>Published from [campaign/lorebook/factions/frontier-league.md](https://github.com/skeolan/Loner-Spacer/blob/4ffce2cfd675f251a3d4a6a7e767b43d84451746/campaign/lorebook/factions/frontier-league.md).</sub>
+<sub>Published from [campaign/lorebook/factions/frontier-league.md](https://github.com/skeolan/Loner-Spacer/blob/3d87297925f84aadf9cb0f5b29921f4d5f2ae4f9/campaign/lorebook/factions/frontier-league.md).</sub>
 
