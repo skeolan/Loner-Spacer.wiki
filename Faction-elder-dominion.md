@@ -16,5 +16,5 @@ No connection between the Elder Dominion and the Charybdis Rift is established.
 
 ---
 
-<sub>Published from [campaign/lorebook/factions/elder-dominion.md](https://github.com/skeolan/Loner-Spacer/blob/3d87297925f84aadf9cb0f5b29921f4d5f2ae4f9/campaign/lorebook/factions/elder-dominion.md).</sub>
+<sub>Published from [campaign/lorebook/factions/elder-dominion.md](https://github.com/skeolan/Loner-Spacer/blob/ee3a962dc85363b82952f0c81ca94b6a694bcf9a/campaign/lorebook/factions/elder-dominion.md).</sub>
 

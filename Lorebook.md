@@ -17,5 +17,5 @@ This directory contains concise, reusable facts established through play. Each e
 
 ---
 
-<sub>Published from [campaign/lorebook/README.md](https://github.com/skeolan/Loner-Spacer/blob/3d87297925f84aadf9cb0f5b29921f4d5f2ae4f9/campaign/lorebook/README.md).</sub>
+<sub>Published from [campaign/lorebook/README.md](https://github.com/skeolan/Loner-Spacer/blob/ee3a962dc85363b82952f0c81ca94b6a694bcf9a/campaign/lorebook/README.md).</sub>
 
