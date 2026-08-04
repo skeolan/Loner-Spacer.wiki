@@ -10,17 +10,17 @@
 
 ## Established Facts
 
-- Three survey vessels have disappeared nearby.
-- The threat associated with the Rift destroyed the *Argent Surveyor*.
+- Three survey vessels have been lost nearby.
+- The latest, the *Argent Surveyor*, was destroyed by the threat associated with the Rift.
 - No connection to the Predecessors or Elder Dominion is established.
 
 ## Sources
 
-- [Opening Rolls](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/_player/init/opening-rolls.md)
-- [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb)
+- [Opening Rolls](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/_player/init/opening-rolls.md)
+- [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb)
 
 
 ---
 
-<sub>Published from [campaign/lorebook/locations/charybdis-rift.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/lorebook/locations/charybdis-rift.md).</sub>
+<sub>Published from [campaign/lorebook/locations/charybdis-rift.md](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/lorebook/locations/charybdis-rift.md).</sub>
 

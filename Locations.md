@@ -8,10 +8,11 @@ This directory contains one small page per significant place. Record stable phys
 ## Contents
 
 - [Charybdis Rift](Location-charybdis-rift) -- deep-space anomaly beside Wraith Base.
+- [Drake's Divide](Location-drakes-divide) -- treacherous asteroid field containing a Cinder Ledger drop-point.
 - [Wraith Base](Location-wraith-base) -- station where Chapter 1 opens.
 
 
 ---
 
-<sub>Published from [campaign/lorebook/locations/README.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/lorebook/locations/README.md).</sub>
+<sub>Published from [campaign/lorebook/locations/README.md](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/lorebook/locations/README.md).</sub>
 

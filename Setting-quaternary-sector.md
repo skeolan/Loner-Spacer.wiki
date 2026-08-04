@@ -26,5 +26,5 @@ The origin and nature of the Charybdis Rift threat remain unknown. Play may reve
 
 ---
 
-<sub>Published from [campaign/lorebook/setting/quaternary-sector.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/lorebook/setting/quaternary-sector.md).</sub>
+<sub>Published from [campaign/lorebook/setting/quaternary-sector.md](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/lorebook/setting/quaternary-sector.md).</sub>
 

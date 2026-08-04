@@ -1,1 +1,1 @@
-[Home](Home) | [Nova Darkreach](Player-Nova-Darkreach) | [Horizon Chaser](Player-Horizon-Chaser) | [Lorebook](Lorebook) | [Repository](https://github.com/skeolan/Loner-Spacer) | [Source `cc1cee7`](https://github.com/skeolan/Loner-Spacer/commit/cc1cee7db51d9c42b4042a6e3c1fbe032951d448)
+[Home](Home) | [Nova Darkreach](Player-Nova-Darkreach) | [Horizon Chaser](Player-Horizon-Chaser) | [Lorebook](Lorebook) | [Repository](https://github.com/skeolan/Loner-Spacer) | [Source `0ca6773`](https://github.com/skeolan/Loner-Spacer/commit/0ca6773c482db4d072208be62fd9245a62a00b6d)

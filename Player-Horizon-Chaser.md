@@ -37,12 +37,12 @@
 > [!WARNING]
 > **IMMEDIATE PRESSURES**
 >
-> - Needs hyperfuel before departure
-> - Departure clearance suspended at Wraith Base
-> - Docking clamps engaged
+> - Concordat hyperfuel transfer in progress
+> - Inspection order stayed until return to Wraith Base
+> - Recover the Argent Surveyor navigation core
 
 
 ---
 
-<sub>Published from [campaign/_player/ship-Horizon-Chaser.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/_player/ship-Horizon-Chaser.md).</sub>
+<sub>Published from [campaign/_player/ship-Horizon-Chaser.md](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/_player/ship-Horizon-Chaser.md).</sub>
 

@@ -17,7 +17,6 @@
 | **TRACK** | **STATE** |
 |:---|:---|
 | **LUCK** | ✅ ✅ ✅ ✅ ✅ ✅ |
-| **TWIST** | ⬜ ⬜ ⬜ |
 
 ## TRAITS
 > [!TIP]
@@ -60,5 +59,5 @@
 
 ---
 
-<sub>Published from [campaign/_player/character-Nova-Darkreach.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/_player/character-Nova-Darkreach.md).</sub>
+<sub>Published from [campaign/_player/character-Nova-Darkreach.md](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/_player/character-Nova-Darkreach.md).</sub>
 

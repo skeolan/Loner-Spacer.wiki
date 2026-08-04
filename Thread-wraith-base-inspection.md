@@ -4,8 +4,11 @@
 
 
 - **Status:** Active
-- **Question:** Can Nova protect the Cinder Ledger records and regain departure clearance?
-- **Immediate pressure:** Armed officers are approaching the airlock.
+- **Question:** Can Nova protect the Cinder Ledger records when the stayed inspection resumes?
+- **Current state:** Le Goff halted the forced entry and cleared departure; Castrillo stayed execution only until the *Horizon Chaser* returns to Wraith Base.
+- **Background:** Nova's morning departure-clearance request was pending before Marshal Castrillo suspended it.
+- **Order:** The authenticated order cites a suspected undeclared compartment and authorizes hull-compartment verification.
+- **Unresolved:** Did Commander de Le Goff know of or influence the inspection that began seventy-nine seconds after her offer?
 
 ## Involved
 
@@ -16,5 +19,5 @@
 
 ---
 
-<sub>Published from [campaign/lorebook/threads/wraith-base-inspection.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/lorebook/threads/wraith-base-inspection.md).</sub>
+<sub>Published from [campaign/lorebook/threads/wraith-base-inspection.md](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/lorebook/threads/wraith-base-inspection.md).</sub>
 

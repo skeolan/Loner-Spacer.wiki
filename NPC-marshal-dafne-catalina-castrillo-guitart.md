@@ -6,18 +6,21 @@
 - **Role:** Wraith Base law-enforcement authority
 - **Relationship:** Hostile scrutiny
 - **Faction alignment:** Not yet established
-- **Current status:** Officers are approaching Nova's airlock
+- **Current status:** Withdrew her officers and stayed the inspection until the *Horizon Chaser* returns
 
 ## Established Facts
 
 - Suspended the *Horizon Chaser*'s departure clearance.
 - Claims credible intelligence that the ship contains an undeclared compartment.
 - Ordered Nova to open the airlock for inspection.
+- Transmitted an authenticated order citing a suspected undeclared compartment and authorizing hull-compartment verification.
+- Threatened to execute the inspection without Nova's cooperation; the airlock remains closed.
+- Stayed execution at Commander de Le Goff's intervention but refused to erase the order.
 
 ## Sources
 
-- [Opening Rolls](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/_player/init/opening-rolls.md)
-- [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb)
+- [Opening Rolls](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/_player/init/opening-rolls.md)
+- [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb)
 
 > [!NOTE]
 > **OOC**
@@ -26,5 +29,5 @@
 
 ---
 
-<sub>Published from [campaign/lorebook/npcs/marshal-dafne-catalina-castrillo-guitart.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/lorebook/npcs/marshal-dafne-catalina-castrillo-guitart.md).</sub>
+<sub>Published from [campaign/lorebook/npcs/marshal-dafne-catalina-castrillo-guitart.md](https://github.com/skeolan/Loner-Spacer/blob/0ca6773c482db4d072208be62fd9245a62a00b6d/campaign/lorebook/npcs/marshal-dafne-catalina-castrillo-guitart.md).</sub>
 
