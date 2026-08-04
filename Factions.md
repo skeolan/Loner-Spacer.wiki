@@ -17,5 +17,5 @@ This directory contains one small page per organization. Record concept, known a
 
 ---
 
-<sub>Published from [campaign/lorebook/factions/README.md](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/lorebook/factions/README.md).</sub>
+<sub>Published from [campaign/lorebook/factions/README.md](https://github.com/skeolan/Loner-Spacer/blob/dc33bf0b2586ca63dbc8126d84f751a9a8da3404/campaign/lorebook/factions/README.md).</sub>
 

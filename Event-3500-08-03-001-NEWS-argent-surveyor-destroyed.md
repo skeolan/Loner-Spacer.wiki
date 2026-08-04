@@ -27,10 +27,10 @@ Subject: Loss of the Argent Surveyor
 
 > [!NOTE]
 > **OOC**
-> Established by the [opening rolls](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/_player/init/opening-rolls.md) and recorded in [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb).
+> Established by the [opening rolls](https://github.com/skeolan/Loner-Spacer/blob/dc33bf0b2586ca63dbc8126d84f751a9a8da3404/campaign/_player/init/opening-rolls.md) and recorded in [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/dc33bf0b2586ca63dbc8126d84f751a9a8da3404/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb).
 
 
 ---
 
-<sub>Published from [campaign/lorebook/events/3500.08.03.001-NEWS-argent-surveyor-destroyed.md](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/lorebook/events/3500.08.03.001-NEWS-argent-surveyor-destroyed.md).</sub>
+<sub>Published from [campaign/lorebook/events/3500.08.03.001-NEWS-argent-surveyor-destroyed.md](https://github.com/skeolan/Loner-Spacer/blob/dc33bf0b2586ca63dbc8126d84f751a9a8da3404/campaign/lorebook/events/3500.08.03.001-NEWS-argent-surveyor-destroyed.md).</sub>
 
