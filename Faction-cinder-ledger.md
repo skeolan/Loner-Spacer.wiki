@@ -16,10 +16,10 @@
 ## Sources
 
 - [Nova Darkreach](Player-Nova-Darkreach)
-- [Opening Rolls](https://github.com/skeolan/Loner-Spacer/blob/ee3a962dc85363b82952f0c81ca94b6a694bcf9a/campaign/_player/init/opening-rolls.md)
+- [Opening Rolls](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/_player/init/opening-rolls.md)
 
 
 ---
 
-<sub>Published from [campaign/lorebook/factions/cinder-ledger.md](https://github.com/skeolan/Loner-Spacer/blob/ee3a962dc85363b82952f0c81ca94b6a694bcf9a/campaign/lorebook/factions/cinder-ledger.md).</sub>
+<sub>Published from [campaign/lorebook/factions/cinder-ledger.md](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/lorebook/factions/cinder-ledger.md).</sub>
 

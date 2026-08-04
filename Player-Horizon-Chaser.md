@@ -44,5 +44,5 @@
 
 ---
 
-<sub>Published from [campaign/_player/ship-Horizon-Chaser.md](https://github.com/skeolan/Loner-Spacer/blob/ee3a962dc85363b82952f0c81ca94b6a694bcf9a/campaign/_player/ship-Horizon-Chaser.md).</sub>
+<sub>Published from [campaign/_player/ship-Horizon-Chaser.md](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/_player/ship-Horizon-Chaser.md).</sub>
 

@@ -25,10 +25,10 @@ Subject: Charybdis Rift Contract Offer
 
 > [!NOTE]
 > **OOC**
-> Established by the [opening rolls](https://github.com/skeolan/Loner-Spacer/blob/ee3a962dc85363b82952f0c81ca94b6a694bcf9a/campaign/_player/init/opening-rolls.md) and recorded in [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/ee3a962dc85363b82952f0c81ca94b6a694bcf9a/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb).
+> Established by the [opening rolls](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/_player/init/opening-rolls.md) and recorded in [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb).
 
 
 ---
 
-<sub>Published from [campaign/lorebook/events/3500.08.03.002-COMM-concordat-contract-offered.md](https://github.com/skeolan/Loner-Spacer/blob/ee3a962dc85363b82952f0c81ca94b6a694bcf9a/campaign/lorebook/events/3500.08.03.002-COMM-concordat-contract-offered.md).</sub>
+<sub>Published from [campaign/lorebook/events/3500.08.03.002-COMM-concordat-contract-offered.md](https://github.com/skeolan/Loner-Spacer/blob/72a943a1c2907e094017a4fb1576972ea12d05be/campaign/lorebook/events/3500.08.03.002-COMM-concordat-contract-offered.md).</sub>
 
