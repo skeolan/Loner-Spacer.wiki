@@ -8,12 +8,12 @@
 ## Lorebook
 
 - [Lorebook Home](Lorebook)
-- [NPCs](NPCs)
-- [Setting](Setting)
-- [Factions](Factions)
-- [Locations](Locations)
-- [Threads](Threads)
-- [Events](Events)
+  - [NPCs](NPCs)
+  - [Setting](Setting)
+  - [Factions](Factions)
+  - [Locations](Locations)
+  - [Threads](Threads)
+  - [Events](Events)
 
 ## Elsewhere
 
