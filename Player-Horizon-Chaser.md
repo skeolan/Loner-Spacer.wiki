@@ -6,7 +6,7 @@
 ## SHIP PROFILE
 
 
-| **SHIP NAME** | Horizon Chaser |
+| **NAME** | Horizon Chaser |
 |:---|:---|
 | **TYPE** | Courier |
 
@@ -44,5 +44,5 @@
 
 ---
 
-<sub>Published from [campaign/_player/ship-Horizon-Chaser.md](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/_player/ship-Horizon-Chaser.md).</sub>
+<sub>Published from [campaign/_player/ship-Horizon-Chaser.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/_player/ship-Horizon-Chaser.md).</sub>
 

@@ -25,10 +25,10 @@ Subject: Wraith Base Layover
 
 > [!NOTE]
 > **OOC**
-> Established by the [character and ship initialization](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/_player/init/character-generation.md), the [opening rolls](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/_player/init/opening-rolls.md), and the current [Nova Darkreach](Player-Nova-Darkreach) sheet.
+> Established by the [character and ship initialization](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/_player/init/character-generation.md), the [opening rolls](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/_player/init/opening-rolls.md), and the current [Nova Darkreach](Player-Nova-Darkreach) sheet.
 
 
 ---
 
-<sub>Published from [campaign/lorebook/events/3500.08.02.001-JRNL-wraith-base-layover.md](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/lorebook/events/3500.08.02.001-JRNL-wraith-base-layover.md).</sub>
+<sub>Published from [campaign/lorebook/events/3500.08.02.001-JRNL-wraith-base-layover.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/lorebook/events/3500.08.02.001-JRNL-wraith-base-layover.md).</sub>
 

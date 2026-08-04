@@ -29,10 +29,10 @@ Subject: Departure Clearance Suspension and Inspection Order
 
 > [!NOTE]
 > **OOC**
-> Established by the [opening rolls](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/_player/init/opening-rolls.md) and recorded in [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb).
+> Established by the [opening rolls](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/_player/init/opening-rolls.md) and recorded in [Chapter 1 -- Wraith Base](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/chapters/Chapter%201%20-%20Wraith%20Base.ipynb).
 
 
 ---
 
-<sub>Published from [campaign/lorebook/events/3500.08.03.003-SYSL-departure-clearance-suspended.md](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/lorebook/events/3500.08.03.003-SYSL-departure-clearance-suspended.md).</sub>
+<sub>Published from [campaign/lorebook/events/3500.08.03.003-SYSL-departure-clearance-suspended.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/lorebook/events/3500.08.03.003-SYSL-departure-clearance-suspended.md).</sub>
 

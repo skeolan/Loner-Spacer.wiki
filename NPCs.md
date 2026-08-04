@@ -13,7 +13,7 @@ This directory contains one small page per named supporting character. Record id
 ## Naming Convention
 
 - Establish an NPC's cultural and linguistic context before naming them.
-- Generate human names only with [New-NpcName.ps1](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/scripts/New-NpcName.ps1), using a well-supported locale-specific Faker provider or its mixed mode with distinct given-name and family-name components.
+- Generate human names only with [New-NpcName.ps1](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/scripts/New-NpcName.ps1), using a well-supported locale-specific Faker provider or its mixed mode with distinct given-name and family-name components.
 - Record the Faker locale, version, seed, and raw result at the end of the NPC page in the same collapsed format used by event artifacts:
 
 	```markdown
@@ -35,5 +35,5 @@ This directory contains one small page per named supporting character. Record id
 
 ---
 
-<sub>Published from [campaign/lorebook/npcs/README.md](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/lorebook/npcs/README.md).</sub>
+<sub>Published from [campaign/lorebook/npcs/README.md](https://github.com/skeolan/Loner-Spacer/blob/cc1cee7db51d9c42b4042a6e3c1fbe032951d448/campaign/lorebook/npcs/README.md).</sub>
 
