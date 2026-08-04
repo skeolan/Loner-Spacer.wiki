@@ -16,5 +16,5 @@
 
 ---
 
-<sub>Published from [campaign/lorebook/threads/rift-threat.md](https://github.com/skeolan/Loner-Spacer/blob/dc33bf0b2586ca63dbc8126d84f751a9a8da3404/campaign/lorebook/threads/rift-threat.md).</sub>
+<sub>Published from [campaign/lorebook/threads/rift-threat.md](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/lorebook/threads/rift-threat.md).</sub>
 

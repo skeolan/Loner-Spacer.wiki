@@ -23,5 +23,5 @@ Do not import Galaxy Drifter's default search-for-Earth premise or named faction
 
 ---
 
-<sub>Published from [campaign/lorebook/setting/source-policy.md](https://github.com/skeolan/Loner-Spacer/blob/dc33bf0b2586ca63dbc8126d84f751a9a8da3404/campaign/lorebook/setting/source-policy.md).</sub>
+<sub>Published from [campaign/lorebook/setting/source-policy.md](https://github.com/skeolan/Loner-Spacer/blob/0981952daada519c3e0925d660192f985a1e5460/campaign/lorebook/setting/source-policy.md).</sub>
 
